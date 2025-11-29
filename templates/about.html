@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock title %}
+
+{% block body %}
+
+<div class="container">
+    <div class="card">
+        <h2>About This App</h2>
+
+        <p style="font-size: 17px; line-height: 1.8; color: #374151;">
+            Welcome to <strong>MotiveTODO</strong> — a simple and modern Todo Application 
+            designed to help you organize your daily tasks effortlessly.
+        </p>
+
+        <h3 style="margin-top: 25px; color: #111827;">✨ How This App Works</h3>
+
+        <ul style="font-size: 16px; line-height: 1.8; color: #374151; margin-top: 10px;">
+            <li><strong>Add Tasks:</strong> Enter a task title and description, then click <em>Submit</em> to save it.</li>
+
+            <li><strong>View Tasks:</strong> All your todos are displayed in a clean table format, showing:
+                <ul>
+                    <li>Task Number</li>
+                    <li>Title</li>
+                    <li>Description</li>
+                    <li>Created Time</li>
+                </ul>
+            </li>
+
+            <li><strong>Update Tasks:</strong> Click <button style="background:#10b981; color:white; padding:4px 10px; border:none; border-radius:5px;">Update</button> to edit the title or description of an existing task.</li>
+
+            <li><strong>Delete Tasks:</strong> Remove a task permanently by clicking 
+                <button style="background:#ef4444; color:white; padding:4px 10px; border:none; border-radius:5px;">Delete</button>.
+            </li>
+
+            <li><strong>Search Tasks:</strong> Use the search bar in the navbar to instantly find tasks by title.</li>
+        </ul>
+
+        <h3 style="margin-top: 25px; color: #111827;">🗂️ Behind the Scenes (Technical Overview)</h3>
+
+        <p style="font-size: 16px; line-height: 1.8; color: #374151;">
+            This app uses:
+        </p>
+        <ul style="font-size: 16px; line-height: 1.8; color: #374151;">
+            <li><strong>Flask</strong> as the backend web framework</li>
+            <li><strong>SQLite</strong> as the lightweight database</li>
+            <li><strong>SQLAlchemy</strong> for ORM-based database interaction</li>
+            <li><strong>HTML + CSS</strong> for clean and responsive design</li>
+        </ul>
+
+        <p style="margin-top: 20px; font-size: 16px; line-height: 1.8; color: #374151;">
+            It's built to be fast, lightweight, and easy to understand — perfect for students and developers learning Flask.
+        </p>
+
+        <p style="margin-top: 30px; font-size: 16px; text-align: center; color: #6b7280;">
+            Thanks for using MotiveTODO! 🚀
+        </p>
+
+    </div>
+</div>
+
+{% endblock %}
